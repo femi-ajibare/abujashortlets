@@ -1,6 +1,9 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # Point functions at a dedicated folder. The project's UI setting uses the
+  # repo root ("."), which makes Netlify treat vite.config.ts as a function.
+  functions = "netlify/functions"
 
 [[redirects]]
   from = "/*"
